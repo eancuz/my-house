@@ -17,6 +17,11 @@ button,label.c{font:500 15px/1.2 Figtree,system-ui,sans-serif;min-height:44px;cu
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
+#tabs{display:flex;background:#1b1c1e;padding:0 max(4vw,16px);gap:4px;overflow-x:auto}#tabs a{flex:none;display:grid;place-items:center;min-height:50px;padding:0 14px;color:#d5d2cb;text-decoration:none;font-weight:600;font-size:15px;border-bottom:4px solid transparent}#tabs a[aria-current]{color:#fff;border-color:#e6a673}
+</style>
+<nav id="tabs" aria-label="House designs"><a href="./" aria-current=page>Modern house</a><a href="barndominium.html">Barndominium floor plan</a></nav>
+
+<style>
 header{padding:20px max(4vw,16px) 16px;display:grid;gap:6px}header p{color:var(--soft)}
 #stage{position:relative;height:min(64vh,720px);min-height:400px;background:#a9bfd6;overflow:hidden}
 #gl{width:100%;height:100%;display:block;touch-action:none;outline-offset:-3px}
@@ -64,7 +69,7 @@ label.c{display:flex;align-items:center;gap:9px}label.c input{width:22px;height:
 <section class="band dark"><div class="in"><h2>What came from where</h2>
 <div class="sw" aria-label="Materials"><div style="background:#f4f2ec;color:#1b1c1e">White board and batten</div><div style="background:#33353a;color:#fff">Black shingles and metal</div><div style="background:#8d4f27;color:#fff">Cedar posts and doors</div><div style="background:#c9b8aa;color:#1b1c1e">Whitewashed brick</div><div style="background:#c29e73;color:#1b1c1e">White oak floors</div><div style="background:#5a3423;color:#fff">Walnut island</div><div style="background:#b98f46;color:#1b1c1e">Brass hardware</div></div>
 <div class="two"><div><h3>Kept from the black house</h3><ul><li>Main suite alone on the garage side, with three bedrooms on the other</li><li>Kitchen, breakfast nook and great room open to each other, with the dining room at the front</li><li>Closet that connects to the laundry, walk-in pantry, mudroom off the garage</li><li>Side-entry garage, wide front porch and covered back porch</li></ul></div>
-<div><h3>Changed for you</h3><ul><li><b>No basement or bonus room.</b> Both staircases are gone. That space is now a storage closet and a mechanical room for the water heater and air handler, with the powder room shifted to fit.</li><li><b>Porch doors swing out.</b> Both pairs of glass doors in the great room open toward the back porch.</li><li><b>Raised floor.</b> The house stands on a brick base with five steps up to the front door at the 30-inch setting.</li><li><b>Deeper front porch,</b> running the full width between the wings. In the original it narrows and steps back.</li><li><b>Bedroom 2 has no bathroom.</b> That space now holds its walk-in closet.</li><li><b>Matching closets.</b> Bedrooms 2, 3 and 4 each have a walk-in closet of the same size.</li><li><b>Room sizes.</b> The main bedroom is 16 by 18 feet, and the other three are 12 by 12.</li><li><b>One shared bathroom.</b> Bedrooms 3 and 4 each have a door into the shared vanity, and a third door opens to the hall for Bedroom 2 and guests. The combined tub and shower and the toilet are behind their own door. The tub bump-out on the side wall is gone.</li></ul></div>
+<div><h3>Changed for you</h3><ul><li><b>No basement or bonus room.</b> Both staircases are gone. That space is now a storage closet and a mechanical room for the water heater and air handler, with the powder room shifted to fit.</li><li><b>Porch doors swing out.</b> Both pairs of glass doors in the great room open toward the back porch.</li><li><b>Raised floor.</b> The house stands on a brick base with five steps up to the front door at the 30-inch setting.</li><li><b>Deeper front porch,</b> running the full width between the wings. In the original it narrows and steps back.</li><li><b>Bedroom 2 has no bathroom.</b> That space now holds its walk-in closet.</li><li><b>Hall closet.</b> The hallway door that used to lead into the shared bathroom is now a closet.</li><li><b>Matching closets.</b> Bedrooms 2, 3 and 4 each have a walk-in closet of the same size.</li><li><b>Room sizes.</b> The main bedroom is 16 by 18 feet, and the other three are 12 by 12.</li><li><b>One shared bathroom.</b> Only Bedrooms 3 and 4 open into it, each with its own sliding door to the double sinks. The combined tub and shower and the toilet are behind their own door. The tub bump-out on the side wall is gone.</li></ul></div>
 <div><h3>From your videos</h3><ul><li>Whitewashed brick base, cedar posts and wood double doors</li><li>White cabinets, tapered range hood, dark wood island and brass pendants</li><li>Stone fireplace with a wood mantel and arched built-ins</li><li>Vaulted great room with cedar beams, and a brick fireplace on the back porch</li></ul></div>
 <div><h3>From the cream house</h3><ul><li>One long, simple main roof</li><li>Full-width porch under a black metal roof</li><li>A centered front gable with a window. It is only for looks: there is no upstairs.</li></ul></div></div></div></section>
 
@@ -112,7 +117,7 @@ H.walls=[
  W(54.5,18,57,18), W(57,18,57,30.5,['d',20,22.6,0,6.8,{h:1,s:1}]),
  W(54.5,30.5,73,30.5,['d',57.5,60.1,0,6.8,{h:1,s:1}]),
  W(67,30.5,67,35.27,['d',31,33.5,0,6.8,{h:0,s:-1}]), // Bedroom 2's walk-in closet
- W(60.5,10.5,60.5,30.5,['d',18.7,21.4,0,6.8,{h:0,s:1}],['d',15,17.6,0,6.8,{h:1,s:1}]),
+ W(60.5,10.5,60.5,30.5,['d',18.7,21.4,0,6.8,{h:0,s:1}],['d',15.3,17.7,0,6.8,{h:1,s:-1}]), W(60.5,14.9,63,14.9), W(63,14.9,63,18.1),
  W(60.5,18.1,73,18.1,['p',63.4,66,0,6.8,{}],['d',68.6,71,0,6.8,{h:1,s:1}]),
  W(67,2,67,18.1,['d',10.8,13.1,0,6.8,{h:1,s:1}],['d',2.5,5,0,6.8,{h:1,s:-1}]),
  W(67,13.4,73,13.4), W(67,6.77,73,6.77),
@@ -129,7 +134,7 @@ H.rooms=[
  R('Pantry',24,11,35.5,18.5,10,{ly:13.2}), R('Great room',35.5,18.5,54.5,37.5,14.5,{big:1,ly:21.7,vault:1}),
  R('Dining',35.5,6,47,18.5,10,{big:1,ly:16.2}), R('Foyer',47,8,54.5,18.5,10,{ly:15}),
  R('Closet',67,30.5,73,35.27,9,{ly:33.4,dt:"5'-6\" x 4'-4\""}), R('Bedroom 2',54.5,30.5,67,43,9,{big:1,lx:61.4,ly:35.3,dt:"12'-0\" x 12'-0\""}),
- R('Bedroom 3',60.5,18.1,73,30.5,9,{big:1,lx:66.2,ly:22.3,dt:"12'-0\" x 12'-0\""}), R('Closet',67,13.4,73,18.1,9,{ly:16.3,dt:"5'-6\" x 4'-4\""}), R('Shared vanity',60.5,10.5,67,18.1,9,{tile:1,lx:64.8,ly:13.2}),
+ R('Bedroom 3',60.5,18.1,73,30.5,9,{big:1,lx:66.2,ly:22.3,dt:"12'-0\" x 12'-0\""}), R('Closet',67,13.4,73,18.1,9,{ly:16.3,dt:"5'-6\" x 4'-4\""}), R('Hall closet',60.5,14.9,63,18.1,9,{nolabel:1,dim:0}), R('Shared vanity',60.5,10.5,67,18.1,9,{tile:1,lx:64.8,ly:13.2,dim:0}),
  R('Shared bath',67,6.77,73,13.4,9,{tile:1,lx:68.8,ly:10.4}), R('Closet',67,2,73,6.77,9,{ly:4.9,dt:"5'-6\" x 4'-4\""}), R('Bedroom 4',54.5,-2,67,10.5,9,{big:1,lx:63.1,ly:7.7,dt:"12'-0\" x 12'-0\""}),
  R('Coats',54.5,10.5,57,14,9,{ly:12.3,dim:0}), R('Linen',54.5,18,57,24.25,9,{ly:21,rot:1,dim:0}), R('Hall',57,10.5,60.5,30.5,9,{ly:24.5,dim:0,rot:1}), R('Hall',54.5,14,60.5,18,9,{dim:0,nolabel:1,ly:16})];
 H.front={x0:24,x1:54.5,y0:-1,y1:11}; H.rear={x0:35.5,x1:54.5,y0:37.5,y1:49.5};
@@ -369,7 +374,7 @@ function build(F,mode){ // mode: 'out' | 'cut' | 'walk'
   bar([71.6,13.14,F+6.75],[71.6,12.65,F+6.65],.04,PL,C.brass);cyl(71.6,12.62,F+6.5,F+6.6,.27,.2,PL,C.brass);cyl(71.6,13.08,F+3.7,F+3.95,.16,.16,PL,C.brass);bar([71.6,13.14,F+2.4],[71.6,12.75,F+2.36],.07,PL,C.brass);
   bar([70.5,7,F+6.75],[70.5,13.17,F+6.75],.05,PL,C.brass);for(let i=0;i<9;i++)it(70.42+(i%2)*.09,7.05+i*.17,.35,70.5+(i%2)*.09,7.23+i*.17,6.72,PL,C.white);
   pr(70.42,7,70.42,13.17,'rod');pr(71.35,12.45,71.85,12.95,'o')}wc(68.6,7.35,'n');
- closet(67.25,30.75,72.7,34.95,'en');closet(67.25,13.65,72.7,17.85,'es');closet(67.25,2.3,72.7,6.5,'en');closet(54.8,18.3,56.8,24,'w');closet(54.8,10.8,56.8,13.7,'e');
+ closet(67.25,30.75,72.7,34.95,'en');closet(67.25,13.65,72.7,17.85,'es');closet(67.25,2.3,72.7,6.5,'en');closet(54.8,18.3,56.8,24,'w');closet(60.75,15.15,62.75,17.85,'e');closet(54.8,10.8,56.8,13.7,'e');
  // steps up from the garage
  {const n=Math.max(1,Math.round((F-.5)/.5));for(let i=1;i<=n;i++)box(18.9,25-.2-i*1,.5,22.7,25-.2-(i-1)*1,F-(i-1)*(F-.5)/n,M.conc,C.conc);H.gSteps=n}
 
@@ -434,7 +439,7 @@ H.postsF.forEach(x=>rc(x-.4,-.8,x+.4,0,'po'));H.postsR.forEach(x=>rc(x-.4,48.5,x
 H.rooms.forEach(r=>{if(r.nolabel)return;const x=r.lx||(r.x0+r.x1)/2,y=r.ly||(r.y0+r.y1)/2;if(r.rot){tx(x,y,r.n,'s',-90);return}tx(x,y,r.n,r.big?'b':'m');
  let w=r.x1-r.x0-.45,d=r.y1-r.y0-.45;if(r.garage){w=25;d=22.5}if(r.n==='Kitchen')d=24;if(r.n==='Closet'&&r.dim!==0&&r.y1-r.y0<5){tx(x,y-1,r.dt||ft(w)+' x '+ft(d),'s');return}
  if(r.dim!==0)tx(x,y-(r.big?1.25:1.05),r.dt||ft(w)+' x '+ft(d),r.big?'d':'s');if(r.sub)tx(x,y-2.35,r.sub,'s');if(r.vault)tx(x,y-2.4,"14'-6\" vaulted, cedar beams",'s')});
-tx(35.5,3.2,'Front porch','m');tx(35.5,2.1,"30'-6\" wide",'s');tx(41,41.8,'Back porch','m');tx(41,40.7,"19'-0\" x 12'-0\"",'s');tx(58.7,27.7,'','s');tx(55.75,27.6,'fireplace','s',-90);tx(71.75,9.6,'tub / shower','s',-90);tx(3.7,26.4,'Garage storage','s');tx(31.2,26.2,'','s');
+tx(35.5,3.2,'Front porch','m');tx(35.5,2.1,"30'-6\" wide",'s');tx(41,41.8,'Back porch','m');tx(41,40.7,"19'-0\" x 12'-0\"",'s');tx(58.7,27.7,'','s');tx(55.75,27.6,'fireplace','s',-90);tx(71.75,9.6,'tub / shower','s',-90);tx(61.8,16.3,'Hall','s');tx(61.8,15.5,'closet','s');tx(3.7,26.4,'Garage storage','s');tx(31.2,26.2,'','s');
 // dimension strings
 const dimH=(y,xs)=>{li(xs[0],y,xs[xs.length-1],y,'dm');xs.forEach((x,i)=>{li(x,y-.5,x,y+.5,'dm');o.push(`<path class="tk" d="M${X(x)-5} ${Y(y)+5}l10 -10"/>`);if(i)tx((x+xs[i-1])/2,y+.35,ft(x-xs[i-1]),'dt')})},dimV=(x,ys)=>{li(x,ys[0],x,ys[ys.length-1],'dm');ys.forEach((y,i)=>{li(x-.5,y,x+.5,y,'dm');o.push(`<path class="tk" d="M${X(x)-5} ${Y(y)+5}l10 -10"/>`);if(i)tx(x-.35,(y+ys[i-1])/2,ft(y-ys[i-1]),'dt',-90)})};
 dimH(-8.2,[-1.5,24,54.5,73]);dimH(-10.2,[-1.5,73]);dimV(-4.3,[0,25,43.5,62]);dimV(76,[-2,18.1,30.5,43]);
@@ -564,7 +569,7 @@ js.addEventListener('pointerdown',e=>{js.setPointerCapture(e.pointerId);sj(e);js
 // ---- controls
 const OUT=[['Front',{az:-.42,el:.17,dist:1}],['Straight on',{az:0,el:.09,dist:1}],['Garage side',{az:-1.25,el:.2,dist:1}],['Back',{az:2.75,el:.2,dist:1,ty:32}],['Front door',{az:.10,el:.10,dist:.36,tx:48,ty:4,tz:7.5}],['Above',{az:-.35,el:.95,dist:1.15,ty:28}]];
 const CUT=[['Whole house',{az:-.25,el:1.05,dist:1,tx:36,ty:28,tz:2}],['Straight down',{az:0,el:1.5,dist:.98,tx:36,ty:28,tz:2}],['Kitchen and great room',{az:-.5,el:.85,dist:.52,tx:39,ty:28,tz:3}],['Main suite',{az:.55,el:.95,dist:.5,tx:12,ty:46,tz:3}],['Bedroom wing',{az:.5,el:1,dist:.55,tx:62,ty:20,tz:3}]];
-const WALK=[['Walk up to the door',[50.6,-21,0,.03]],['Foyer',[50.8,9.3,-.12,0]],['Great room',[37.6,20.3,.98,.04]],['Kitchen',[34.6,35.8,-2.5,-.06]],['Nook',[25.6,34.2,.62,-.03]],['Dining',[36.7,17.6,2.55,-.05]],['Main bedroom',[22.6,60.6,-2.55,-.08]],['Main bath',[3.3,44.7,.10,-.10]],['Main closet',[5.2,42.4,3.45,-.10]],['Mudroom',[19.6,36.6,2.75,-.05]],['Bedroom 2',[55.5,31.4,.68,-.06]],['Shared bath',[65.6,17,-2.25,-.12]],['Shared tub and shower',[67.9,12.3,2.2,-.12]],['Back porch',[36.6,48,1.95,.05]]];
+const WALK=[['Walk up to the door',[50.6,-21,0,.03]],['Foyer',[50.8,9.3,-.12,0]],['Great room',[37.6,20.3,.98,.04]],['Kitchen',[34.6,35.8,-2.5,-.06]],['Nook',[25.6,34.2,.62,-.03]],['Dining',[36.7,17.6,2.55,-.05]],['Main bedroom',[22.6,60.6,-2.55,-.08]],['Main bath',[3.3,44.7,.10,-.10]],['Main closet',[5.2,42.4,3.45,-.10]],['Mudroom',[19.6,36.6,2.75,-.05]],['Bedroom 2',[55.5,31.4,.68,-.06]],['Shared bath',[66.2,14.2,-1.85,-.14]],['Shared tub and shower',[67.9,12.3,2.2,-.12]],['Back porch',[36.6,48,1.95,.05]]];
 const chips=()=>{const L=S.mode==='out'?OUT:S.mode==='cut'?CUT:WALK;$('spots').innerHTML=L.map((l,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===S.spot}">${l[0]}</button>`).join('')};
 const go=i=>{S.spot=i;if(S.mode==='walk'){[S.x,S.y,S.yaw,S.pitch]=WALK[i][1];S.z=ground(S.x,S.y)+5.5;where()}else Object.assign(S,S.mode==='out'?{tx:37,ty:20,tz:7}:{},(S.mode==='out'?OUT:CUT)[i][1]);S.dirty=true;chips()};window.go=go;
 $('spots').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
