@@ -67,7 +67,7 @@ label.c{display:flex;align-items:center;gap:9px}label.c input{width:22px;height:
 .sw{display:flex;flex-wrap:wrap;gap:0;margin-top:20px}.sw div{flex:1 1 120px;min-height:104px;padding:12px;display:flex;align-items:end;font-weight:600;font-size:14px;line-height:1.25}
 </style>
 <section class="band dark"><div class="in"><h2>How it is designed</h2>
-<div class="sw" aria-label="Materials"><div style="background:#f4f2ec;color:#1b1c1e">White board and batten</div><div style="background:#33353a;color:#fff">Black metal roof</div><div style="background:#8d4f27;color:#fff">Cedar posts, beams and doors</div><div style="background:#c9b8aa;color:#1b1c1e">Whitewashed brick base</div><div style="background:#c29e73;color:#1b1c1e">Oak-look floors</div><div style="background:#5a3423;color:#fff">Dark wood island</div><div style="background:#b98f46;color:#1b1c1e">Brass hardware</div></div>
+<div class="sw" aria-label="Materials"><div style="background:#f4f2ec;color:#1b1c1e">White board and batten</div><div style="background:#33353a;color:#fff">Black metal roof</div><div style="background:#8d4f27;color:#fff">Cedar posts, beams and doors</div><div style="background:#cfcdc7;color:#1b1c1e">Plain concrete base</div><div style="background:#c29e73;color:#1b1c1e">Oak-look floors</div><div style="background:#5a3423;color:#fff">Dark wood island</div><div style="background:#b98f46;color:#1b1c1e">Brass hardware</div></div>
 <div class="two"><div><h3>From the pictures</h3><ul><li>The L shape, with the garage and master suite on the left and two bedrooms on the right</li><li>Kitchen, dining and living in one open room, with an office by the front door</li><li>Front porch, covered back patio, and a half bath for guests near the master</li></ul></div>
 <div><h3>Changed to a barndo look</h3><ul><li>Black standing-seam metal roof in place of shingles</li><li>The same white vertical siding on every side, with no stone or brick outside</li><li>Cedar posts and trusses, wood front doors and black windows</li></ul></div>
 <div><h3>One story</h3><ul><li>The stairs are gone. The foyer stays, with a coat closet where the stairs were.</li><li>The office moved over a little, so Bedrooms 2 and 3 each get a deep closet of about the same size</li></ul></div>
@@ -659,5 +659,5 @@ f.onsubmit=e=>{e.preventDefault();save(i.value.trim())};box.querySelector('#rnNo
 f.onkeydown=e=>{e.stopPropagation();if(e.key==='Escape')close()};
 read();show();addEventListener('pageshow',()=>{read();show()})}
 </script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});</script>
 </body></html>

@@ -652,5 +652,5 @@ f.onsubmit=e=>{e.preventDefault();save(i.value.trim())};box.querySelector('#rnNo
 f.onkeydown=e=>{e.stopPropagation();if(e.key==='Escape')close()};
 read();show();addEventListener('pageshow',()=>{read();show()})}
 </script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});</script>
 </body></html>
