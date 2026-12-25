@@ -583,5 +583,26 @@ mode('out');requestAnimationFrame(tick);
 }}
 
 </script>
+<style>
+#tabs a{flex:1 1 0;min-width:0;max-width:230px;padding:4px 6px;overflow-wrap:break-word}#tabs{padding:0 6px}header h1{overflow-wrap:anywhere}
+#rn{margin-top:10px}#rn button,#rn input{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid currentColor;background:transparent;color:inherit;padding:0 14px}#rn button{font-weight:600;cursor:pointer}
+#rn form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#rn [hidden]{display:none}#rn label{flex:1 0 100%;font-weight:600}#rn input{flex:1 1 200px;min-width:0;max-width:420px}#rn small{flex:1 0 100%;font-size:14px}
+</style>
+<script>
+// House names typed by the person using the app. They stay on this device.
+{const K='house-names',me='index.html',h=document.querySelector('header'),t=h.querySelector('h1'),h0=t.textContent,d0=document.title,tabs=[...document.querySelectorAll('#tabs a')];
+let names={};const read=()=>{try{names=JSON.parse(localStorage.getItem(K))||{}}catch(e){names={}}};
+tabs.forEach(a=>a.dataset.name=a.textContent);
+const file=a=>a.getAttribute('href')==='./'?'index.html':a.getAttribute('href');
+const show=()=>{tabs.forEach(a=>a.textContent=names[file(a)]||a.dataset.name);t.textContent=names[me]||h0;document.title=names[me]||d0};
+const box=document.createElement('div');box.id='rn';box.innerHTML='<button type="button" id="rnOpen">Rename</button><form hidden><label for="rnName">Name for this house</label><input id="rnName" maxlength="30" autocomplete="off" enterkeyhint="done"><button type="submit">Save</button><button type="button" id="rnNo">Cancel</button><button type="button" id="rnOld">Use original name</button><small id="rnMsg" role="status"></small></form>';h.append(box);
+const f=box.querySelector('form'),o=box.querySelector('#rnOpen'),i=box.querySelector('#rnName'),msg=box.querySelector('#rnMsg');
+const close=()=>{f.hidden=true;o.hidden=false;o.focus()};
+const save=v=>{read();if(v)names[me]=v;else delete names[me];try{localStorage.setItem(K,JSON.stringify(names))}catch(e){show();msg.textContent='This browser is not saving names, so the new name will be gone when you leave the page.';return}show();close()};
+o.onclick=()=>{i.value=names[me]||tabs.find(a=>a.hasAttribute('aria-current')).dataset.name;msg.textContent='Saved on this device only.';box.querySelector('#rnOld').hidden=!names[me];o.hidden=true;f.hidden=false;i.focus();i.select()};
+f.onsubmit=e=>{e.preventDefault();save(i.value.trim())};box.querySelector('#rnNo').onclick=close;box.querySelector('#rnOld').onclick=()=>save('');
+f.onkeydown=e=>{e.stopPropagation();if(e.key==='Escape')close()};
+read();show();addEventListener('pageshow',()=>{read();show()})}
+</script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body></html>
